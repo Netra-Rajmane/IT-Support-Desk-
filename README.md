@@ -301,20 +301,6 @@ Maintains the sequence used to generate unique complaint IDs, such as `PRB-1001`
 
 ## 9. Screenshots
 
-Add screenshots of your actual running application here.
-
-Suggested screenshots:
-
-1. Login and Registration pages
-2. Employee Dashboard
-3. IT Support Staff Dashboard
-4. Create Problem page
-5. Problem Details page
-6. Before Photo and After Photo evidence
-7. Completed complaint with resolution notes
-
-## Screenshots
-
 ### Login Page
 
 ![Login Page](screenshots/login.png)
@@ -349,7 +335,56 @@ Suggested screenshots:
 
 https://github.com/Netra-Rajmane/IT-Support-Desk-
 
-## 12. Author
+## 12. AI Development Experience – CodeZero
+
+CodeZero was used as an AI development assistant during the development and review of the IT Support Desk MERN application. It helped analyze the existing codebase, understand application workflows, identify potential issues, and suggest improvements.
+
+### CodeZero-Assisted Development Activities
+
+#### Activity 1: Problem Creation and Backend Validation Analysis
+
+- Analyzed the problem creation workflow in the React frontend and Express backend.
+- Reviewed title, description, category, and photo validation.
+- Identified validation differences and potential error-handling issues.
+- Independently reviewed the relevant frontend and backend source files.
+
+#### Activity 2: Authentication and API Error Handling Review
+
+- Reviewed login API handling for invalid email and password.
+- Analyzed JWT generation, verification, and expiration handling.
+- Reviewed Employee and IT Support Staff role-based access control.
+- Examined how backend errors are returned and displayed in React.
+- Identified improvements for server errors and network failures.
+
+#### Activity 3: Backend Validation and Testing Review
+
+- Reviewed backend ticket validation and Mongoose model constraints.
+- Examined photo upload restrictions, including file type and size.
+- Inspected existing backend test scripts and test files.
+- Identified important API workflows requiring automated tests.
+- No automated tests were executed because no existing backend test script or test suite was found during the review.
+
+#### Activity 4: Frontend and Backend Validation Consistency Review
+
+- Compared frontend and backend title and description validation.
+- Checked category values and priority defaults.
+- Reviewed photo upload validation differences.
+- Examined whitespace handling, incorrect data types, and API error messages.
+- Identified opportunities to reduce duplicated validation rules.
+
+### Independent Verification
+
+The developer independently inspected the relevant project files and reviewed the CodeZero findings against the existing implementation.
+
+These four documented activities were source-code analysis and review. No code modifications were made as part of these activities, and no database records were changed.
+
+### Outcome
+
+CodeZero-assisted reviews helped improve understanding of the application's architecture, authentication flow, validation rules, error handling, and testing requirements.
+
+The reviews also identified areas for future improvement, particularly automated backend testing and consistent validation across the frontend and backend.
+
+## 13. Author
 
 **Netra Shreepal Rajmane**
 
