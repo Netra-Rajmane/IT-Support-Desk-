@@ -32,4 +32,4 @@ backend/uploads/after/*
 
 # Keep empty upload directories
 !backend/uploads/before/.gitkeep
-!backend/uploads/after/.gitkeep
+!backend/uploads/after/.gitkeep~$*.docx
