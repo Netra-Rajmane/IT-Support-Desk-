@@ -313,6 +313,28 @@ Suggested screenshots:
 6. Before Photo and After Photo evidence
 7. Completed complaint with resolution notes
 
+## Screenshots
+
+### Login Page
+
+![Login Page](screenshots/login.png)
+
+### Employee Dashboard
+
+![Employee Dashboard](screenshots/employee-dashboard.png)
+
+### Support Staff Dashboard
+
+![Support Staff Dashboard](screenshots/support-dashboard.png)
+
+### Create Problem
+
+![Create Problem](screenshots/create-problem.png)
+
+### Problem Details
+
+![Problem Details](screenshots/problem-details.png)
+
 ## 10. Future Enhancements
 
 - Email notifications for complaint updates.
